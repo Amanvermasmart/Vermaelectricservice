@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Verma Electric Service</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>Verma Electric Service</h1>
+    <p>Proprietor: Sonu Verma | Electricians: Aman Verma & Karan Verma</p>
+  </header>
+
+  <main class="container">
+    <section class="services">
+      <h2>Our Services & Charges</h2>
+      <ul>
+        <li>Fan Repair – ₹150</li>
+        <li>Cooler Repair – ₹250 + parts</li>
+        <li>Washing Machine Repair – ₹350 + parts</li>
+        <li>Wiring – ₹1000 per room</li>
+      </ul>
+    </section>
+
+    <section class="booking">
+      <h2>Book a Service</h2>
+      <form id="bookingForm">
+        <label>पूरा नाम<input type="text" id="name" required></label>
+        <label>पता / गली<input type="text" id="address" required></label>
+        <label>पिनकोड<input type="text" id="pincode" required></label>
+        <label>मोबाइल<input type="tel" id="mobile" required></label>
+        <label>ईमेल (यदि हो)<input type="email" id="email"></label>
+
+        <label>सेवा चुनें
+          <select id="service" required>
+            <option value="Fan Repair – ₹150">Fan Repair – ₹150</option>
+            <option value="Cooler Repair – ₹250 + parts">Cooler Repair – ₹250 + parts</option>
+            <option value="Washing Machine Repair – ₹350 + parts">Washing Machine Repair – ₹350 + parts</option>
+            <option value="Wiring – ₹1000 per room">Wiring – ₹1000 per room</option>
+          </select>
+        </label>
+
+        <label>रूम संख्या (वायरिंग के लिए)<input type="number" id="rooms" min="1" value="1"></label>
+
+        <label>नोट्स<textarea id="notes" rows="3"></textarea></label>
+
+        <button type="submit">Book Now</button>
+      </form>
+
+      <p id="status" class="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Contact: +91-9170543177 (WhatsApp) | Email: amanve9170@gmail.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
